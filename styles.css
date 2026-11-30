@@ -122,7 +122,7 @@ button, input, textarea { font: inherit; }
 .fit { background: var(--cream); color: var(--ink); }
 .marquee { overflow: hidden; border-block: 2px solid var(--green-dark); background: var(--leaf); }
 .marquee__track { display: flex; width: max-content; animation: slide 30s linear infinite; }
-.marquee__track span { font-family: var(--display); text-transform: uppercase; color: var(--green-dark); font-size: clamp(3.2rem, 14vw, 9rem); line-height: 1.05; white-space: nowrap; padding-right: .3em; }
+.marquee__track span { font-family: var(--display); text-transform: uppercase; color: var(--green-dark); font-size: clamp(3.2rem, 14vw, 9rem); line-height: 1.2; white-space: nowrap; padding-right: .3em; padding-top: .12em; }
 @keyframes slide { to { transform: translateX(-50%); } }
 .fit__split { display: grid; }
 .fit__panel { padding: 44px 24px; background: var(--cream-2); }
