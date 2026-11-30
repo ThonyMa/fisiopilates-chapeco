@@ -302,3 +302,10 @@ button, input, textarea { font: inherit; }
 .hours td { color: var(--ink); white-space: nowrap; }
 @media (min-width: 900px) { .nav__menu a { white-space: nowrap; } }
 @media (min-width: 900px) and (max-width: 1100px) { .nav__menu a { padding: 8px 8px; font-size: .74rem; letter-spacing: .06em; } }
+
+/* Áreas atendidas */
+.areas { margin-top: 36px; padding: 28px 22px; border-radius: var(--r); border: 1px solid rgba(244,239,221,.25); }
+.areas__title { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 1.5rem; color: var(--cream); margin-bottom: 16px; }
+.areas__list { list-style: none; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.areas__list li { background: var(--green-dark); color: var(--cream); border-radius: 999px; padding: 8px 16px; font-weight: 600; font-size: .92rem; }
+.areas__note { color: var(--leaf); margin: 0; font-size: .95rem; }
