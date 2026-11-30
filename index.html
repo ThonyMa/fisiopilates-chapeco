@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Fisiopilates | Fisioterapia e Pilates em Chapecó</title>
-  <meta name="description" content="Clínica de fisioterapia e pilates no Centro de Chapecó. Tratamento da dor, pilates em aparelhos e atendimento adaptado a cada paciente. Nota 4,7 no Google. Agende sua avaliação pelo WhatsApp.">
+  <meta name="description" content="Clínica de fisioterapia e pilates no Centro de Chapecó: fisioterapia clínica e domiciliar, pilates solo e aparelhos, dry needling e liberação miofascial. Aceita TotalPass e Wellhub. Agende pelo WhatsApp.">
   <meta name="theme-color" content="#1F4046">
   <!-- TROCAR ao publicar: domínio definitivo -->
   <link rel="canonical" href="https://fisiopilates-chapeco.vercel.app/">
@@ -16,7 +16,7 @@
   <meta property="og:url" content="https://fisiopilates-chapeco.vercel.app/">
   <meta property="og:image" content="https://fisiopilates-chapeco.vercel.app/img/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
@@ -44,7 +44,8 @@
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "06:00", "closes": "21:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "06:00", "closes": "12:00" }
     ],
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "15", "bestRating": "5" }
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "15", "bestRating": "5" },
+    "sameAs": ["https://www.instagram.com/fisiopilates_fisioterapia/"]
   }
   </script>
 </head>
@@ -55,8 +56,7 @@
   <header class="topbar">
     <div class="topbar__inner">
       <a href="#inicio" class="brand" aria-label="Fisiopilates, voltar ao início">
-        <!-- TROCAR LOGO: substitua por <img src="img/logo.png" alt="Fisiopilates" height="40"> quando receber o arquivo oficial. -->
-        <svg class="brand__mark" viewBox="0 0 24 40" aria-hidden="true"><path d="M14 2c-6 6-9 12-4 19 4 6 2 12-5 17 9-3 14-10 10-18-3-6-3-11-1-18z" fill="currentColor"/></svg>
+        <img class="brand__logo" src="img/logo.png" alt="" width="58" height="80">
         <span class="brand__name">Fisiopilates</span>
       </a>
       <nav class="nav" aria-label="Seções">
@@ -89,7 +89,7 @@
 
         <div class="hero__card">
           <img src="img/st-reformer2-sm.webp" alt="Paciente alongando sentada no reformer" width="427" height="640" loading="lazy">
-          <p>Fisioterapia e pilates no Centro de Chapecó, com atendimento individual e exercícios adaptados à sua necessidade.</p>
+          <p>Fisioterapia clínica e domiciliar e pilates no Centro de Chapecó, com o fisioterapeuta Tiago Nonnenmacher e equipe.</p>
           <a class="pill pill--cream pill--sm js-wa" data-msg="avaliacao" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Agendar avaliação</a>
         </div>
 
@@ -116,7 +116,8 @@
             <li>Quem está se recuperando de uma lesão e quer voltar a se mexer com segurança</li>
             <li>Quem quer começar o pilates com orientação de perto</li>
             <li>Crianças, adultos e a melhor idade, cada um no seu ritmo</li>
-            <li>Quem prefere um tratamento pensado para si, e não uma aula genérica</li>
+            <li>Quem precisa de fisioterapia em casa</li>
+            <li>Quem usa TotalPass ou Wellhub</li>
           </ul>
           <a class="pill pill--green" href="#agendar">Quero agendar</a>
         </div>
@@ -147,44 +148,60 @@
     </section>
 
     <!-- ============ ATENDIMENTOS ============ -->
-    <!-- CONFIRMAR COM O CLIENTE: lista de serviços (ex.: ortopédica, pós-operatório, RPG, acupuntura, liberação miofascial) e fotos reais da clínica. -->
-    <section class="section section--green" id="atendimentos" aria-labelledby="mod-title">
+        <section class="section section--green" id="atendimentos" aria-labelledby="mod-title">
       <div class="wrap">
         <header class="head">
           <p class="eyebrow">Atendimentos</p>
           <h2 id="mod-title" class="display">Um tratamento para <em class="script">cada</em> corpo</h2>
         </header>
-        <ul class="mods">
+        <!-- Fonte: bio do Instagram @fisiopilates_fisioterapia, Wellhub e CNES. CONFIRMAR COM O CLIENTE e trocar as fotos genéricas pelas da clínica. -->
+        <ul class="mods mods--6">
           <li class="mod">
             <img src="img/st-pernas-sm.webp" alt="Exercício de reabilitação com alça no reformer" width="453" height="640" loading="lazy">
             <div class="mod__body">
-              <h3>Fisioterapia</h3>
-              <p>Avaliação e tratamento para dores, lesões e recuperação de movimentos, com plano feito para você.</p>
-              <a class="link js-wa" data-msg="fisioterapia" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
+              <h3>Fisioterapia clínica</h3>
+              <p>Avaliação e tratamento de dores, lesões e limitações de movimento, com plano individual.</p>
+              <a class="link js-wa" data-msg="fisioterapia clínica" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
+            </div>
+          </li>
+          <li class="mod">
+            <img src="img/st-acessorios-sm.webp" alt="Acessórios de fisioterapia e pilates: bolas, anéis e elásticos" width="427" height="640" loading="lazy">
+            <div class="mod__body">
+              <h3>Fisioterapia domiciliar</h3>
+              <p>Atendimento na sua casa, para quem tem dificuldade de se deslocar ou está em recuperação.</p>
+              <a class="link js-wa" data-msg="fisioterapia domiciliar" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
             </div>
           </li>
           <li class="mod">
             <img src="img/st-reformer-sm.webp" alt="Aula de pilates no reformer" width="640" height="427" loading="lazy">
             <div class="mod__body">
-              <h3>Pilates em aparelhos</h3>
-              <p>Força, postura e flexibilidade, com exercícios ajustados ao seu objetivo e ao seu momento.</p>
-              <a class="link js-wa" data-msg="pilates em aparelhos" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
+              <h3>Pilates solo e aparelhos</h3>
+              <p>Força, postura e flexibilidade, com aulas adaptadas ao seu momento, inclusive para gestantes.</p>
+              <a class="link js-wa" data-msg="pilates" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
+            </div>
+          </li>
+          <li class="mod">
+            <img src="img/st-anel-sm.webp" alt="Exercício com anel flexível" width="427" height="640" loading="lazy">
+            <div class="mod__body">
+              <h3>Dry needling</h3>
+              <p>Agulhamento a seco para aliviar pontos de tensão e dor muscular.</p>
+              <a class="link js-wa" data-msg="dry needling" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
             </div>
           </li>
           <li class="mod">
             <img src="img/st-arco-sm.webp" alt="Alongamento orientado no reformer" width="453" height="640" loading="lazy">
             <div class="mod__body">
-              <h3>Tratamento da dor</h3>
-              <p>Cuidado para dores e inflamações que atrapalham o dia a dia, sempre respeitando os seus limites.</p>
-              <a class="link js-wa" data-msg="tratamento da dor" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
+              <h3>Liberação miofascial</h3>
+              <p>Técnica manual para soltar a musculatura, reduzir a dor e melhorar a mobilidade.</p>
+              <a class="link js-wa" data-msg="liberação miofascial" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
             </div>
           </li>
           <li class="mod">
             <img src="img/st-prancha-sm.webp" alt="Exercício de fortalecimento no reformer" width="640" height="453" loading="lazy">
             <div class="mod__body">
-              <h3>Todas as idades</h3>
-              <p>Das crianças à melhor idade, cada atendimento é adaptado a quem está sendo cuidado.</p>
-              <a class="link js-wa" data-msg="atendimento" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
+              <h3>Reabilitação e cinesioterapia</h3>
+              <p>Exercícios terapêuticos para recuperar força e função depois de lesões ou cirurgias.</p>
+              <a class="link js-wa" data-msg="reabilitação" href="https://wa.me/5549999407979" target="_blank" rel="noopener">Quero agendar →</a>
             </div>
           </li>
         </ul>
@@ -203,6 +220,18 @@
           </ul>
           <p class="areas__note">Recursos como ultrassom terapêutico, ondas curtas e eletroestimulação complementam o tratamento.</p>
         </div>
+        <div class="areas areas--estrutura">
+          <h3 class="areas__title">Estrutura e facilidades</h3>
+          <ul class="areas__list">
+            <li>Ar-condicionado</li>
+            <li>Vestiário</li>
+            <li>Wi-Fi</li>
+            <li>Elevador</li>
+            <li>Acesso para cadeira de rodas</li>
+            <li>Adaptações para pessoas autistas</li>
+          </ul>
+          <p class="areas__note">Aceita <strong>TotalPass</strong> e <strong>Wellhub</strong>. Pagamento no crédito, débito ou aproximação. Consulte os convênios pelo WhatsApp.</p>
+        </div>
       </div>
     </section>
 
@@ -217,7 +246,7 @@
         <ul class="plans plans--steps">
           <li class="plan plan--featured">
             <p class="plan__freq"><span class="plan__num">01</span> Avaliação</p>
-            <p>Conversa sobre o que você sente, seu histórico e seu objetivo.</p>
+            <p>Conversa com o fisioterapeuta sobre o que você sente, seu histórico e seu objetivo.</p>
           </li>
           <li class="plan plan--featured">
             <p class="plan__freq"><span class="plan__num">02</span> Plano de tratamento</p>
@@ -266,7 +295,7 @@
             <div class="chips">
               <label class="chip"><input type="radio" name="modalidade" value="Fisioterapia" checked><span>Fisioterapia</span></label>
               <label class="chip"><input type="radio" name="modalidade" value="Pilates"><span>Pilates</span></label>
-              <label class="chip"><input type="radio" name="modalidade" value="Tratamento da dor"><span>Dor</span></label>
+              <label class="chip"><input type="radio" name="modalidade" value="Fisioterapia domiciliar"><span>Em casa</span></label>
               <label class="chip"><input type="radio" name="modalidade" value="Ainda não sei"><span>Não sei</span></label>
             </div>
           </fieldset>
@@ -336,12 +365,12 @@
   <footer class="footer">
     <div class="wrap footer__grid">
       <div>
-        <p class="brand brand--footer"><svg class="brand__mark" viewBox="0 0 24 40" aria-hidden="true"><path d="M14 2c-6 6-9 12-4 19 4 6 2 12-5 17 9-3 14-10 10-18-3-6-3-11-1-18z" fill="currentColor"/></svg><span class="brand__name">Fisiopilates</span></p>
-        <p>Clínica de fisioterapia e pilates em Chapecó.</p>
+        <p class="brand brand--footer"><img class="brand__logo" src="img/logo.png" alt="" width="58" height="80"><span class="brand__name">Fisiopilates</span></p>
+        <p>Clínica de fisioterapia e pilates em Chapecó. Fisioterapeuta responsável: Tiago Nonnenmacher.</p>
       </div>
       <ul class="footer__list">
         <li><a class="js-wa" href="https://wa.me/5549999407979" target="_blank" rel="noopener">WhatsApp (49) 99940-7979</a></li>
-        <!-- ADICIONAR: Instagram oficial quando o cliente informar -->
+        <li><a href="https://www.instagram.com/fisiopilates_fisioterapia/" target="_blank" rel="noopener">Instagram @fisiopilates_fisioterapia</a></li>
         <li>Rua Barão do Rio Branco, 430 E, Centro, Chapecó - SC</li>
       </ul>
     </div>
